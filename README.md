@@ -14,7 +14,7 @@ As a Statistics student, I created this project to demonstrate my skills in Pyth
 - `Customer_eda.pdf`: PDF export for quick reading.
 - `__results___66_0.png`: Example visualization (spending by cluster).
 - `requirement.txt`: Python dependencies (pandas, seaborn, scikit-learn, etc.).
-
+- `Mall customers.csv`:The Data csv file
 ## How to View/Run
 - View the notebook directly on GitHub (click `Customer_eda.ipynb`).
 - Download and run in Jupyter: Install dependencies with `pip install -r requirements.txt`.
