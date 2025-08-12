@@ -6,6 +6,7 @@ As a Statistics student, I created this project to demonstrate my skills in Pyth
 ## Key Features
 - **Data Cleaning**: Checked for nulls and duplicates.
 - **Visualizations**: Histograms, scatter plots, boxplots using seaborn and matplotlib.
+- **Lorenz Curve**: Income inequality with gini coefficient.
 - **Clustering**: KMeans to identify 5 customer groups, with descriptive stats per cluster.
 - **Insights**: E.g., Cluster 1 has high income and spending , ideal for targeted ads.
 
